@@ -1,0 +1,18 @@
+# 개인 정보 — 절대 커밋 금지 (각 사용자가 로컬에서 생성)
+profile.json
+**/profile.json
+!**/profile.example.json
+
+# 하네스 실행 산출물(학회 폴더/신청서/영수증 등)은 저장소에 올리지 않음
+*.docx
+*.pdf
+*.hwp
+*.jpg
+*.jpeg
+*.png
+
+# 파이썬/OS
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db

@@ -1,0 +1,18 @@
+{
+  "_comment": "이 파일을 작업 폴더 루트에 'profile.json'으로 복사한 뒤 본인 정보로 채우세요. 기관 정보(영남대 의대 / 의과학연구소 ioms@yu.ac.kr / 출장허가원 포털 경로 / 분기 규칙)는 하네스에 고정값으로 들어 있어 적지 않아도 됩니다. 여기에는 사람마다 달라지는 개인 정보만 넣습니다.",
+  "applicant": {
+    "name_ko": "홍길동",
+    "title": "조교수",
+    "department": "내과학교실",
+    "signature_block": [
+      "Hong, Gil-Dong, MD, PhD",
+      "+82 10 0000 0000",
+      "your-email@example.com",
+      "Assistant professor",
+      "Division of Cardiology",
+      "Department of Internal Medicine",
+      "Yeungnam University Medical Center",
+      "170, Hyeonchung-ro, Nam-gu, Daegu, Republic of Korea"
+    ]
+  }
+}

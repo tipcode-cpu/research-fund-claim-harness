@@ -1,0 +1,13 @@
+{
+  "name": "research-fund-claim",
+  "owner": {
+    "name": "<배포자 이름>"
+  },
+  "plugins": [
+    {
+      "name": "research-fund-claim-harness",
+      "source": "./research-fund-claim-harness",
+      "description": "영남대 의대 전용. 연구조성활동비 지급신청을 Phase 0~4로 처리하는 하네스 (스킬 7 + 에이전트 5)."
+    }
+  ]
+}
